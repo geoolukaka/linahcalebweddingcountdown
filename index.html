@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Linah &amp; Caleb | Wedding Invitation</title>
+<meta name="description" content="You are warmly invited to celebrate the wedding of Linah & Caleb on 6 February 2027, Bungoma.">
+<meta property="og:type" content="website"><meta property="og:title" content="Linah & Caleb | Wedding Invitation">
+<meta property="og:description" content="You are warmly invited to celebrate the wedding of Linah & Caleb — 6 February 2027, Bungoma.">
+<!-- After deploying, replace YOUR-DOMAIN with your real Vercel domain so WhatsApp/Facebook show the preview image -->
+<meta property="og:image" content="https://YOUR-DOMAIN.vercel.app/images/og-image.jpg">
+<meta property="og:image:width" content="600"><meta property="og:image:height" content="600">
+<meta name="theme-color" content="#1f3fc4">
+<link rel="icon" type="image/png" href="images/favicon.png"><link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400&display=swap">
+<link rel="stylesheet" href="styles.css"></head><body>
+<nav><b id="mono">L &amp; C</b><div class="links"><a href="#home">Home</a><a href="#story">Our Day</a><a href="#gallery">Story</a><a href="#venues">Venues</a><a href="#map">Map</a><a href="#photos" id="navPhotos" hidden>Photos</a><button id="theme" aria-label="Switch between light and dark mode" title="Light / Dark">☾</button></div></nav>
+<header class="hero" id="home"><div class="in"><div>
+<div class="eyebrow">✦ We are getting married ✦</div><h1 id="pair"></h1><div class="full" id="full"></div>
+<div class="today"><small>Today</small><div class="date" id="date"></div></div>
+<div class="wday"><span>Wedding day: <b id="wdate"></b></span><span class="togo" id="togo" aria-live="polite"></span></div>
+<div class="venue"><img class="pin" src="images/pin.png" alt="" width="16" height="26"> <b id="venue"></b><span id="place"></span></div>
+<blockquote class="verse"><p id="verse"></p><cite id="verseRef"></cite></blockquote>
+<div class="btns"><a class="btn" href="#venues">View Details</a><div class="menu"><button class="btn ghost" id="calbtn" aria-haspopup="true">Add to Calendar</button>
+<div class="pop" id="calmenu" hidden><a id="gcal" target="_blank" rel="noopener">Google Calendar</a><a id="ocal" target="_blank" rel="noopener">Outlook Calendar</a><button id="ics">Apple / Other (.ics)</button></div></div></div></div>
+<div class="photo"><img alt="The couple" src="images/couple.jpg" width="800" height="800"></div></div></header>
+<section class="vsec fade" id="moments" aria-label="Videos"><div class="gal vgal"><button class="gbtn prev" id="vprev" aria-label="Previous video">‹</button><button class="gbtn next" id="vnext" aria-label="Next video">›</button>
+<div class="vtrack" id="vids" tabindex="0"></div></div><div class="vdots" id="vdots"></div></section>
+<section class="bgsun fade"><div class="eyebrow">The big day is coming</div><h2>Let the countdown <i>begin</i></h2>
+<div class="cd"><div><b id="d">00</b><span>Days</span></div><div><b id="h">00</b><span>Hours</span></div><div><b id="m">00</b><span>Minutes</span></div><div><b id="s">00</b><span>Seconds</span></div></div></section>
+<section id="story" class="fade"><div class="eyebrow">Our special day</div><h2>A moment worth <i>celebrating.</i></h2><div class="orn">❦</div>
+<p class="wrap">With joyful hearts, we invite you to join us as we begin a beautiful new chapter together. Your presence will make our day even more meaningful as we celebrate love, family, friendship, and the beginning of forever.</p></section>
+<section class="alt fade" id="gallery"><div class="eyebrow">Our love story</div><h2>Moments that led <i>to us</i></h2><div class="orn">❦</div>
+<p class="wrap">Swipe, drag or use the arrows to walk through our journey.</p>
+<div class="gal"><button class="gbtn prev" id="gprev" aria-label="Previous photo">‹</button><button class="gbtn next" id="gnext" aria-label="Next photo">›</button>
+<div class="track" id="gtrack" tabindex="0" aria-label="Photo gallery of the couple's story"></div></div>
+<div class="gprog" aria-hidden="true"><i id="gfill"></i></div><p class="hint">← swipe or drag →</p></section>
+<section class="fade" id="venues"><div class="eyebrow">Join us</div><h2>The celebration</h2><p class="wrap">Two beautiful moments. One unforgettable day.</p>
+<div class="cards"><div class="card"><small>01 · THE CEREMONY</small><h3>Wedding Ceremony</h3><div class="orn">❦</div><div id="c1"></div></div>
+<div class="card"><small>02 · THE CELEBRATION</small><h3>Reception</h3><div class="orn">❦</div><div id="c2"></div></div></div></section>
+<section class="fade" id="map"><div class="eyebrow">Find us</div><h2>Location <i>pin</i></h2><p class="wrap" id="mapcap"></p>
+<div class="mapbox"><iframe id="mapf" title="Wedding location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+<div class="btns" style="justify-content:center"><a class="btn" id="mapPin" target="_blank" rel="noopener"><img class="pin" src="images/pin.png" alt="" width="16" height="26"> Open in Google Maps</a><a class="btn ghost" id="mapDir" target="_blank" rel="noopener">Get Directions</a></div></section>
+<section class="alt fade" id="photos" hidden><div class="eyebrow">Memories</div><h2>Wedding <i>photos</i></h2><div class="orn">❦</div>
+<p class="wrap">Relive the day, download your favourites, and add your own photos to the shared album.</p>
+<div class="btns" style="justify-content:center"><a class="btn" id="photoBtn" target="_blank" rel="noopener">📷 Open Photo Album</a></div>
+<div class="qr" id="qrbox" hidden><div id="qr"></div><small>Scan to open the album</small></div></section>
+<footer><div class="eyebrow" style="color:#e8cd85">With love</div><h2>We can’t wait to celebrate with you.</h2><p id="foot"></p><p id="foot2"></p>
+<div class="btns" style="justify-content:center"><a class="btn" id="rsvp" hidden target="_blank" rel="noopener">RSVP on WhatsApp</a><button class="btn" id="share">Share Invitation</button></div>
+<p class="credit">Designed by GoTech Solutions</p></footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script><script src="config.js"></script><script src="app.js"></script></body></html>
